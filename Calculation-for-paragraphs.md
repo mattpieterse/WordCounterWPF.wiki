@@ -11,7 +11,36 @@ Imagine you have a text box filled with text. This method helps you count how ma
 The method takes a string text as input, representing the content to be analyzed. It returns an integer value indicating the number of paragraphs found.
 
 ```cs
-public static int GetParagraphCount(string text)
+public static int GetParagraphCount(string text) {
+    if (string.IsNullOrEmpty(text)) {
+        return 0;
+    }
+
+    int count = 0;
+    bool isInsideParagraph = false;
+    for (int i = 0; i < text.Length; i++) {
+        char c = text[i];
+
+        // Check for non-white character
+        if (!char.IsWhiteSpace(c) && (i != text.Length - 1)) {
+            // Check if still inside of a paragraph
+            if (!isInsideParagraph) {
+                isInsideParagraph = true;
+                count++;
+            }
+        }
+        else { // End of paragraph with consecutive empty lines
+            isInsideParagraph = false;
+        }
+    }
+
+    // Check if this is the final paragraph
+    if (isInsideParagraph) {
+        count++;
+    }
+
+    return count;
+}
 ```
 
 ### Logic
