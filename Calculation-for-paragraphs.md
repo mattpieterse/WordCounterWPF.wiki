@@ -42,7 +42,7 @@ public static int GetParagraphCount(string text) {
 }
 ```
 
-### Logic
+### Logical flow
 
 This method effectively addresses edge cases like single-line content, consecutive empty lines, and content followed by a single newline, providing a more robust solution for counting paragraphs than by simply tracking the occurrence of newline characters.
 
