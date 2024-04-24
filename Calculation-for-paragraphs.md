@@ -2,8 +2,7 @@
 
 Imagine you have a text box filled with text. This method helps you count how many separate paragraphs are in that text, even if there are blank lines or a single line at the end. It does this by checking each character in the text and keeping track of whether it's inside a paragraph or not.
 
-- If it finds a bunch of letters or symbols that aren't spaces, it considers it the beginning of a new paragraph (unless it's the very last line).
-- If it encounters a space, it might be the end of a paragraph, but only if there aren't more spaces or a newline character following it (like hitting <kbd>enter</kbd> twice).
+- If it finds a bunch of letters or symbols that aren't spaces, it considers it the beginning of a new paragraph (unless it's the very last line). If it encounters a space, it might be the end of a paragraph, but only if there aren't more spaces or a newline character following it (like hitting <kbd>enter</kbd> twice).
 - Finally, it checks if the last line has any content and counts it as a paragraph if it does.
 
 ## Technical documentation
