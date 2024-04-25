@@ -49,4 +49,9 @@ string converted = text
   - If a paragraph in the string array is null or contains only whitespace characters, the algorithm disregards it as a valid paragraph, as it does not contain any language symbols or digits, and continues to the next loop iteration. This validation primarily disregards paragraphs that only contain spaces and/or tabs.
 - Once all paragraphs in the string array have been validated, the method will return the `count` value which represents the number of valid paragraphs found within the parameter string.
 
+#### Known Issues
+
+- The algorithm does not account for all potential newline characters, only the two specified.
+- The algorithm is bound by the maximum length of a string.
+
 _Last updated: 2024-04-25_
