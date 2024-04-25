@@ -44,7 +44,7 @@ string converted = text
     .Replace("\r", "\n");  // Convert: Carriage Return (CR) -> Unix Line Feed (LF)
 ```
 
-- The converted string is then split into a string array, using the standardized Line Feed (LF) newline-character to separate the paragraphs within the string. Each paragraph must pass two conditions to eliminate any instances of edge cases that may return inaccurate results. If both conditions are met, the paragraph counter variable is incremented, and the next iteration will occur.
+- The converted string is then split into a string array, using the standardized Line Feed (LF) newline-character to separate the paragraphs within the string. Each paragraph must pass two conditions to eliminate any instances of edge cases that may return inaccurate results. If both conditions are met, the paragraph counter variable is incremented.
   - If a paragraph in the string array is null or empty, the algorithm detects it as being multiple newlines between a paragraph and continues to the next loop iteration. 
   - If a paragraph in the string array is null or contains only whitespace characters, the algorithm disregards it as a valid paragraph, as it does not contain any language symbols or digits, and continues to the next loop iteration. This validation primarily disregards paragraphs that only contain spaces and/or tabs.
 - Once all paragraphs in the string array have been validated, the method will return the `count` value which represents the number of valid paragraphs found within the parameter string.
