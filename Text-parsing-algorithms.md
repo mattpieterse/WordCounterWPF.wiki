@@ -1,7 +1,5 @@
 ## Paragraphs
 
-This method calculates the number of paragraphs present within a provided string. It achieves this by first standardizing newline characters across different operating systems and then iterating through the lines to identify paragraph breaks.
-
 ```cs
 TextInterpreter.GetParagraphCount(string);
 ```
@@ -32,6 +30,8 @@ public static int GetParagraphCount(string text) {
 ```
 
 ### Technical documentation
+
+This method calculates the number of paragraphs present within a provided string. It achieves this by first standardizing newline characters across different operating systems and then iterating through the lines to identify paragraph breaks.
 
 #### Logical Flow
 
