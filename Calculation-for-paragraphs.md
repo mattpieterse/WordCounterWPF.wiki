@@ -35,7 +35,7 @@ public static int GetParagraphCount(string text) {
 
 ### Logical Flow
 
-- The method validates whether the parameter string is null or empty using `string.IsNullOrEmpty()` and invokes an early return condition, returning 0 if it is true.
+- The method validates whether the parameter string is null or empty using `string.IsNullOrEmpty()` and invokes an early return condition, returning zero if it is true.
 - In order for the method functionality to work across different platforms and from multiple sources, the newline character string must first be standardized before the string can be parsed. All occurrences of the Windows Carriage Return Line Feed (CRLF) and the MacOS-Classic Carriage Return (CR), are replaced with the Line Feed (LF) newline character used in Unix-based systems. This is done using the string `Replace()` method.
 
 ```cs
